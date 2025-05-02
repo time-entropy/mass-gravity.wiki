@@ -1,0 +1,7 @@
+INTRODUCTION.
+This work proposes a novel unification framework that bridges the chasm between quantum field theory and general relativity by revealing their shared geometric foundation in spacetime deformation dynamics. While the Standard Model successfully unifies electromagnetic, weak, and strong interactions through U(1)×SU(2)×SU(3) gauge symmetries, its integration with gravity has remained elusive. Here we demonstrate that both color confinement in QCD and gravitational curvature fundamentally arise from compression and stretching of space elementary quanta (SEQ) network- with SU(3) interactions generating mass through local spatial compression and gravity emerging via non-local SEQ network deformation. This geometric correspondence suggests a deeper connection between gauge theory and gravitation than previously recognized, where hadronic matter curves spacetime through the same mechanism that creates its mass-energy content. Although presented at a conceptual level, the framework's consistency with established phenomena (including asymptotic freedom, gravitational lensing, and the equivalence principle) provides compelling motivation for future mathematical formalization. The proposed SEQ-mediated unification maintains compatibility with existing quantum and relativistic frameworks, potentially opening new pathways toward quantum gravity.
+
+-Mass: The stored elastic potential energy of the compressed SEQ network.
+-Gravity: The consequential stretching of surrounding spacetime.
+
+https://doi.org/10.5281/zenodo.15088555
